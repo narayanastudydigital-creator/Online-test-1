@@ -1,0 +1,493 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Indian Drainage System Online Test</title>
+<style>
+body { font-family: Arial; background:#f5f5f5; padding:20px; }
+.container { background:#fff; padding:20px; border-radius:10px; max-width:900px; margin:auto; }
+h2 { text-align:center; }
+.question { margin-bottom:15px; }
+button { padding:10px 20px; font-size:16px; }
+.result { font-size:18px; font-weight:bold; color:green; margin-top:20px; }
+</style>
+</head>
+
+<body>
+<div class="container">
+<h2>Indian Drainage System – Online Test</h2>
+<p><b>Marking Scheme:</b> +1 for correct | –0.25 for wrong</p>
+
+<form id="quizForm">
+
+<script>
+const questions = [
+["Which river is known as the 'Sorrow of Bihar'?", ["Kosi","Ganga","Gandak","Son"], 0],
+["Narmada flows into which sea?", ["Bay of Bengal","Arabian Sea","Indian Ocean","Gulf of Mannar"], 1],
+["Which is a perennial river?", ["Luni","Sabarmati","Godavari","Tapi"], 2],
+["Longest river of Peninsular India?", ["Krishna","Godavari","Mahanadi","Cauvery"], 1],
+["Largest delta in India?", ["Godavari","Mahanadi","Krishna","Ganga–Brahmaputra"], 3],
+["Brahmaputra enters India through?", ["Arunachal Pradesh","Assam","Sikkim","Nagaland"], 0],
+["Which does NOT flow into Bay of Bengal?", ["Godavari","Krishna","Narmada","Mahanadi"], 2],
+["Source of River Ganga?", ["Gangotri Glacier","Yamunotri","Siachen","Zemu"], 0],
+["'Dakshin Ganga' refers to?", ["Krishna","Cauvery","Godavari","Tungabhadra"], 2],
+["Luni drains into?", ["Bay of Bengal","Arabian Sea","Rann of Kutch","Gulf of Khambhat"], 2],
+["Main tributary of Ganga?", ["Chambal","Yamuna","Son","Gandak"], 1],
+["River from Amarkantak?", ["Godavari","Narmada","Tapi","Krishna"], 1],
+["Which flows westward?", ["Godavari","Mahanadi","Narmada","Cauvery"], 2],
+["Tsangpo is name of Brahmaputra in?", ["India","China","Bhutan","Bangladesh"], 1],
+["River forming Chilika Lake?", ["Mahanadi","Godavari","Krishna","Cauvery"], 0],
+["Largest drainage basin?", ["Indus","Ganga","Godavari","Krishna"], 1],
+["Tungabhadra is tributary of?", ["Krishna","Godavari","Cauvery","Mahanadi"], 0],
+["River forming estuaries?", ["Godavari","Krishna","Narmada","Ganga"], 2],
+["Indus originates from?", ["Himalayas","Karakoram","Tibetan Plateau","Aravalli"], 2],
+["River flowing in rift valley?", ["Krishna","Tapi","Mahanadi","Ganga"], 1],
+["Sundarbans delta formed by?", ["Brahmaputra","Ganga","Hooghly","Teesta"], 1],
+["Sabarmati originates from?", ["Vindhya","Aravalli","Satpura","Western Ghats"], 1],
+["River between Vindhya & Satpura?", ["Tapi","Narmada","Luni","Sabarmati"], 1],
+["Snow-fed river?", ["Luni","Godavari","Ganga","Cauvery"], 2],
+["Oldest river system?", ["Indus","Ganga","Narmada","Godavari"], 2]
+];
+
+questions.forEach((q, i) => {
+document.write(`<div class='question'><p><b>Q${i+1}. ${q[0]}</b></p>`);
+q[1].forEach((opt, j) => {
+document.write(`<input type='radio' name='q${i}' value='${j}'> ${opt}<br>`);
+});
+document.write("</div>");
+});
+</script>
+
+<button type="button" onclick="calculateScore()">Submit Test</button>
+</form>
+
+<div id="result" class="result"></div>
+</div>
+
+<script>
+function calculateScore(){
+let score = 0;
+questions.forEach((q, i) => {
+let selected = document.querySelector(`input[name='q${i}']:checked`);
+if(selected){
+if(parseInt(selected.value) === q[2]) score += 1;
+else score -= 0.25;
+}
+});
+document.getElementById("result").innerHTML =
+`Your Final Score: <b>${score.toFixed(2)} / 25</b>`;
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Indian Drainage System Online Test</title>
+<style>
+body { font-family: Arial; background:#f5f5f5; padding:20px; }
+.container { background:#fff; padding:20px; border-radius:10px; max-width:900px; margin:auto; }
+h2 { text-align:center; }
+.question { margin-bottom:15px; }
+button { padding:10px 20px; font-size:16px; }
+.result { font-size:18px; font-weight:bold; color:green; margin-top:20px; }
+</style>
+</head>
+
+<body>
+<div class="container">
+<h2>Indian Drainage System – Online Test</h2>
+<p><b>Marking Scheme:</b> +1 for correct | –0.25 for wrong</p>
+
+<form id="quizForm">
+
+<script>
+const questions = [
+["Which river is known as the ‘Sorrow of Bihar’?", ["Kosi","Ganga","Gandak","Son"], 0],
+["Narmada flows into which sea?", ["Bay of Bengal","Arabian Sea","Indian Ocean","Gulf of Mannar"], 1],
+["Which is a perennial river?", ["Luni","Sabarmati","Godavari","Tapi"], 2],
+["Longest river of Peninsular India?", ["Krishna","Godavari","Mahanadi","Cauvery"], 1],
+["Largest delta in India?", ["Godavari","Mahanadi","Krishna","Ganga–Brahmaputra"], 3],
+["Brahmaputra enters India through?", ["Arunachal Pradesh","Assam","Sikkim","Nagaland"], 0],
+["Which does NOT flow into Bay of Bengal?", ["Godavari","Krishna","Narmada","Mahanadi"], 2],
+["Source of River Ganga?", ["Gangotri Glacier","Yamunotri","Siachen","Zemu"], 0],
+["‘Dakshin Ganga’ refers to?", ["Krishna","Cauvery","Godavari","Tungabhadra"], 2],
+["Luni drains into?", ["Bay of Bengal","Arabian Sea","Rann of Kutch","Gulf of Khambhat"], 2],
+["Main tributary of Ganga?", ["Chambal","Yamuna","Son","Gandak"], 1],
+["River from Amarkantak?", ["Godavari","Narmada","Tapi","Krishna"], 1],
+["Which flows westward?", ["Godavari","Mahanadi","Narmada","Cauvery"], 2],
+["Tsangpo is name of Brahmaputra in?", ["India","China","Bhutan","Bangladesh"], 1],
+["River forming Chilika Lake?", ["Mahanadi","Godavari","Krishna","Cauvery"], 0],
+["Largest drainage basin?", ["Indus","Ganga","Godavari","Krishna"], 1],
+["Tungabhadra is tributary of?", ["Krishna","Godavari","Cauvery","Mahanadi"], 0],
+["River forming estuaries?", ["Godavari","Krishna","Narmada","Ganga"], 2],
+["Indus originates from?", ["Himalayas","Karakoram","Tibetan Plateau","Aravalli"], 2],
+["River flowing in rift valley?", ["Krishna","Tapi","Mahanadi","Ganga"], 1],
+["Sundarbans delta formed by?", ["Brahmaputra","Ganga","Hooghly","Teesta"], 1],
+["Sabarmati originates from?", ["Vindhya","Aravalli","Satpura","Western Ghats"], 1],
+["River between Vindhya & Satpura?", ["Tapi","Narmada","Luni","Sabarmati"], 1],
+["Snow-fed river?", ["Luni","Godavari","Ganga","Cauvery"], 2],
+["Oldest river system?", ["Indus","Ganga","Narmada","Godavari"], 2]
+];
+
+questions.forEach((q, i) => {
+document.write(`<div class='question'><p><b>Q${i+1}. ${q[0]}</b></p>`);
+q[1].forEach((opt, j) => {
+document.write(`<input type='radio' name='q${i}' value='${j}'> ${opt}<br>`);
+});
+document.write("</div>");
+});
+</script>
+
+<button type="button" onclick="calculateScore()">Submit Test</button>
+</form>
+
+<div id="result" class="result"></div>
+</div>
+
+<script>
+function calculateScore(){
+let score = 0;
+questions.forEach((q, i) => {
+let selected = document.querySelector(`input[name='q${i}']:checked`);
+if(selected){
+if(parseInt(selected.value) === q[2]) score += 1;
+else score -= 0.25;
+}
+});
+document.getElementById("result").innerHTML =
+`Your Final Score: <b>${score.toFixed(2)} / 25</b>`;
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Indian Drainage System Online Test</title>
+<style>
+body { font-family: Arial; background:#f5f5f5; padding:20px; }
+.container { background:#fff; padding:20px; border-radius:10px; max-width:900px; margin:auto; }
+h2 { text-align:center; }
+.question { margin-bottom:15px; }
+button { padding:10px 20px; font-size:16px; }
+.result { font-size:18px; font-weight:bold; color:green; margin-top:20px; }
+</style>
+</head>
+
+<body>
+<div class="container">
+<h2>Indian Drainage System – Online Test</h2>
+<p><b>Marking Scheme:</b> +1 for correct | –0.25 for wrong</p>
+
+<form id="quizForm">
+
+<script>
+const questions = [
+["Which river is known as the ‘Sorrow of Bihar’?", ["Kosi","Ganga","Gandak","Son"], 0],
+["Narmada flows into which sea?", ["Bay of Bengal","Arabian Sea","Indian Ocean","Gulf of Mannar"], 1],
+["Which is a perennial river?", ["Luni","Sabarmati","Godavari","Tapi"], 2],
+["Longest river of Peninsular India?", ["Krishna","Godavari","Mahanadi","Cauvery"], 1],
+["Largest delta in India?", ["Godavari","Mahanadi","Krishna","Ganga–Brahmaputra"], 3],
+["Brahmaputra enters India through?", ["Arunachal Pradesh","Assam","Sikkim","Nagaland"], 0],
+["Which does NOT flow into Bay of Bengal?", ["Godavari","Krishna","Narmada","Mahanadi"], 2],
+["Source of River Ganga?", ["Gangotri Glacier","Yamunotri","Siachen","Zemu"], 0],
+["‘Dakshin Ganga’ refers to?", ["Krishna","Cauvery","Godavari","Tungabhadra"], 2],
+["Luni drains into?", ["Bay of Bengal","Arabian Sea","Rann of Kutch","Gulf of Khambhat"], 2],
+["Main tributary of Ganga?", ["Chambal","Yamuna","Son","Gandak"], 1],
+["River from Amarkantak?", ["Godavari","Narmada","Tapi","Krishna"], 1],
+["Which flows westward?", ["Godavari","Mahanadi","Narmada","Cauvery"], 2],
+["Tsangpo is name of Brahmaputra in?", ["India","China","Bhutan","Bangladesh"], 1],
+["River forming Chilika Lake?", ["Mahanadi","Godavari","Krishna","Cauvery"], 0],
+["Largest drainage basin?", ["Indus","Ganga","Godavari","Krishna"], 1],
+["Tungabhadra is tributary of?", ["Krishna","Godavari","Cauvery","Mahanadi"], 0],
+["River forming estuaries?", ["Godavari","Krishna","Narmada","Ganga"], 2],
+["Indus originates from?", ["Himalayas","Karakoram","Tibetan Plateau","Aravalli"], 2],
+["River flowing in rift valley?", ["Krishna","Tapi","Mahanadi","Ganga"], 1],
+["Sundarbans delta formed by?", ["Brahmaputra","Ganga","Hooghly","Teesta"], 1],
+["Sabarmati originates from?", ["Vindhya","Aravalli","Satpura","Western Ghats"], 1],
+["River between Vindhya & Satpura?", ["Tapi","Narmada","Luni","Sabarmati"], 1],
+["Snow-fed river?", ["Luni","Godavari","Ganga","Cauvery"], 2],
+["Oldest river system?", ["Indus","Ganga","Narmada","Godavari"], 2]
+];
+
+questions.forEach((q, i) => {
+document.write(`<div class='question'><p><b>Q${i+1}. ${q[0]}</b></p>`);
+q[1].forEach((opt, j) => {
+document.write(`<input type='radio' name='q${i}' value='${j}'> ${opt}<br>`);
+});
+document.write("</div>");
+});
+</script>
+
+<button type="button" onclick="calculateScore()">Submit Test</button>
+</form>
+
+<div id="result" class="result"></div>
+</div>
+
+<script>
+function calculateScore(){
+let score = 0;
+questions.forEach((q, i) => {
+let selected = document.querySelector(`input[name='q${i}']:checked`);
+if(selected){
+if(parseInt(selected.value) === q[2]) score += 1;
+else score -= 0.25;
+}
+});
+document.getElementById("result").innerHTML =
+`Your Final Score: <b>${score.toFixed(2)} / 25</b>`;
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Indian Drainage System Online Test</title>
+<style>
+body { font-family: Arial; background:#f5f5f5; padding:20px; }
+.container { background:#fff; padding:20px; border-radius:10px; max-width:900px; margin:auto; }
+h2 { text-align:center; }
+.question { margin-bottom:15px; }
+button { padding:10px 20px; font-size:16px; }
+.result { font-size:18px; font-weight:bold; color:green; margin-top:20px; }
+</style>
+</head>
+
+<body>
+<div class="container">
+<h2>Indian Drainage System – Online Test</h2>
+<p><b>Marking Scheme:</b> +1 for correct | –0.25 for wrong</p>
+
+<form id="quizForm">
+
+<script>
+const questions = [
+["Which river is known as the 'Sorrow of Bihar'?", ["Kosi","Ganga","Gandak","Son"], 0],
+["Narmada flows into which sea?", ["Bay of Bengal","Arabian Sea","Indian Ocean","Gulf of Mannar"], 1],
+["Which is a perennial river?", ["Luni","Sabarmati","Godavari","Tapi"], 2],
+["Longest river of Peninsular India?", ["Krishna","Godavari","Mahanadi","Cauvery"], 1],
+["Largest delta in India?", ["Godavari","Mahanadi","Krishna","Ganga–Brahmaputra"], 3],
+["Brahmaputra enters India through?", ["Arunachal Pradesh","Assam","Sikkim","Nagaland"], 0],
+["Which does NOT flow into Bay of Bengal?", ["Godavari","Krishna","Narmada","Mahanadi"], 2],
+["Source of River Ganga?", ["Gangotri Glacier","Yamunotri","Siachen","Zemu"], 0],
+["'Dakshin Ganga' refers to?", ["Krishna","Cauvery","Godavari","Tungabhadra"], 2],
+["Luni drains into?", ["Bay of Bengal","Arabian Sea","Rann of Kutch","Gulf of Khambhat"], 2],
+["Main tributary of Ganga?", ["Chambal","Yamuna","Son","Gandak"], 1],
+["River from Amarkantak?", ["Godavari","Narmada","Tapi","Krishna"], 1],
+["Which flows westward?", ["Godavari","Mahanadi","Narmada","Cauvery"], 2],
+["Tsangpo is name of Brahmaputra in?", ["India","China","Bhutan","Bangladesh"], 1],
+["River forming Chilika Lake?", ["Mahanadi","Godavari","Krishna","Cauvery"], 0],
+["Largest drainage basin?", ["Indus","Ganga","Godavari","Krishna"], 1],
+["Tungabhadra is tributary of?", ["Krishna","Godavari","Cauvery","Mahanadi"], 0],
+["River forming estuaries?", ["Godavari","Krishna","Narmada","Ganga"], 2],
+["Indus originates from?", ["Himalayas","Karakoram","Tibetan Plateau","Aravalli"], 2],
+["River flowing in rift valley?", ["Krishna","Tapi","Mahanadi","Ganga"], 1],
+["Sundarbans delta formed by?", ["Brahmaputra","Ganga","Hooghly","Teesta"], 1],
+["Sabarmati originates from?", ["Vindhya","Aravalli","Satpura","Western Ghats"], 1],
+["River between Vindhya & Satpura?", ["Tapi","Narmada","Luni","Sabarmati"], 1],
+["Snow-fed river?", ["Luni","Godavari","Ganga","Cauvery"], 2],
+["Oldest river system?", ["Indus","Ganga","Narmada","Godavari"], 2]
+];
+
+questions.forEach((q, i) => {
+document.write(`<div class='question'><p><b>Q${i+1}. ${q[0]}</b></p>`);
+q[1].forEach((opt, j) => {
+document.write(`<input type='radio' name='q${i}' value='${j}'> ${opt}<br>`);
+});
+document.write("</div>");
+});
+</script>
+
+<button type="button" onclick="calculateScore()">Submit Test</button>
+</form>
+
+<div id="result" class="result"></div>
+</div>
+
+<script>
+function calculateScore(){
+let score = 0;
+questions.forEach((q, i) => {
+let selected = document.querySelector(`input[name='q${i}']:checked`);
+if(selected){
+if(parseInt(selected.value) === q[2]) score += 1;
+else score -= 0.25;
+}
+});
+document.getElementById("result").innerHTML =
+`Your Final Score: <b>${score.toFixed(2)} / 25</b>`;
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Indian Drainage System Online Test</title>
+<style>
+body { font-family: Arial; background:#f5f5f5; padding:20px; }
+.container { background:#fff; padding:20px; border-radius:10px; max-width:900px; margin:auto; }
+h2 { text-align:center; }
+.question { margin-bottom:15px; }
+button { padding:10px 20px; font-size:16px; }
+.result { font-size:18px; font-weight:bold; color:green; margin-top:20px; }
+</style>
+</head>
+
+<body>
+<div class="container">
+<h2>Indian Drainage System – Online Test</h2>
+<p><b>Marking Scheme:</b> +1 for correct | –0.25 for wrong</p>
+
+<form id="quizForm">
+
+<script>
+const questions = [
+["Which river is known as the ‘Sorrow of Bihar’?", ["Kosi","Ganga","Gandak","Son"], 0],
+["Narmada flows into which sea?", ["Bay of Bengal","Arabian Sea","Indian Ocean","Gulf of Mannar"], 1],
+["Which is a perennial river?", ["Luni","Sabarmati","Godavari","Tapi"], 2],
+["Longest river of Peninsular India?", ["Krishna","Godavari","Mahanadi","Cauvery"], 1],
+["Largest delta in India?", ["Godavari","Mahanadi","Krishna","Ganga–Brahmaputra"], 3],
+["Brahmaputra enters India through?", ["Arunachal Pradesh","Assam","Sikkim","Nagaland"], 0],
+["Which does NOT flow into Bay of Bengal?", ["Godavari","Krishna","Narmada","Mahanadi"], 2],
+["Source of River Ganga?", ["Gangotri Glacier","Yamunotri","Siachen","Zemu"], 0],
+["‘Dakshin Ganga’ refers to?", ["Krishna","Cauvery","Godavari","Tungabhadra"], 2],
+["Luni drains into?", ["Bay of Bengal","Arabian Sea","Rann of Kutch","Gulf of Khambhat"], 2],
+["Main tributary of Ganga?", ["Chambal","Yamuna","Son","Gandak"], 1],
+["River from Amarkantak?", ["Godavari","Narmada","Tapi","Krishna"], 1],
+["Which flows westward?", ["Godavari","Mahanadi","Narmada","Cauvery"], 2],
+["Tsangpo is name of Brahmaputra in?", ["India","China","Bhutan","Bangladesh"], 1],
+["River forming Chilika Lake?", ["Mahanadi","Godavari","Krishna","Cauvery"], 0],
+["Largest drainage basin?", ["Indus","Ganga","Godavari","Krishna"], 1],
+["Tungabhadra is tributary of?", ["Krishna","Godavari","Cauvery","Mahanadi"], 0],
+["River forming estuaries?", ["Godavari","Krishna","Narmada","Ganga"], 2],
+["Indus originates from?", ["Himalayas","Karakoram","Tibetan Plateau","Aravalli"], 2],
+["River flowing in rift valley?", ["Krishna","Tapi","Mahanadi","Ganga"], 1],
+["Sundarbans delta formed by?", ["Brahmaputra","Ganga","Hooghly","Teesta"], 1],
+["Sabarmati originates from?", ["Vindhya","Aravalli","Satpura","Western Ghats"], 1],
+["River between Vindhya & Satpura?", ["Tapi","Narmada","Luni","Sabarmati"], 1],
+["Snow-fed river?", ["Luni","Godavari","Ganga","Cauvery"], 2],
+["Oldest river system?", ["Indus","Ganga","Narmada","Godavari"], 2]
+];
+
+questions.forEach((q, i) => {
+document.write(`<div class='question'><p><b>Q${i+1}. ${q[0]}</b></p>`);
+q[1].forEach((opt, j) => {
+document.write(`<input type='radio' name='q${i}' value='${j}'> ${opt}<br>`);
+});
+document.write("</div>");
+});
+</script>
+
+<button type="button" onclick="calculateScore()">Submit Test</button>
+</form>
+
+<div id="result" class="result"></div>
+</div>
+
+<script>
+function calculateScore(){
+let score = 0;
+questions.forEach((q, i) => {
+let selected = document.querySelector(`input[name='q${i}']:checked`);
+if(selected){
+if(parseInt(selected.value) === q[2]) score += 1;
+else score -= 0.25;
+}
+});
+document.getElementById("result").innerHTML =
+`Your Final Score: <b>${score.toFixed(2)} / 25</b>`;
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Indian Drainage System Online Test</title>
+<style>
+body { font-family: Arial; background:#f5f5f5; padding:20px; }
+.container { background:#fff; padding:20px; border-radius:10px; max-width:900px; margin:auto; }
+h2 { text-align:center; }
+.question { margin-bottom:15px; }
+button { padding:10px 20px; font-size:16px; }
+.result { font-size:18px; font-weight:bold; color:green; margin-top:20px; }
+</style>
+</head>
+
+<body>
+<div class="container">
+<h2>Indian Drainage System – Online Test</h2>
+<p><b>Marking Scheme:</b> +1 for correct | –0.25 for wrong</p>
+
+<form id="quizForm">
+
+<script>
+const questions = [
+["Which river is known as the ‘Sorrow of Bihar’?", ["Kosi","Ganga","Gandak","Son"], 0],
+["Narmada flows into which sea?", ["Bay of Bengal","Arabian Sea","Indian Ocean","Gulf of Mannar"], 1],
+["Which is a perennial river?", ["Luni","Sabarmati","Godavari","Tapi"], 2],
+["Longest river of Peninsular India?", ["Krishna","Godavari","Mahanadi","Cauvery"], 1],
+["Largest delta in India?", ["Godavari","Mahanadi","Krishna","Ganga–Brahmaputra"], 3],
+["Brahmaputra enters India through?", ["Arunachal Pradesh","Assam","Sikkim","Nagaland"], 0],
+["Which does NOT flow into Bay of Bengal?", ["Godavari","Krishna","Narmada","Mahanadi"], 2],
+["Source of River Ganga?", ["Gangotri Glacier","Yamunotri","Siachen","Zemu"], 0],
+["‘Dakshin Ganga’ refers to?", ["Krishna","Cauvery","Godavari","Tungabhadra"], 2],
+["Luni drains into?", ["Bay of Bengal","Arabian Sea","Rann of Kutch","Gulf of Khambhat"], 2],
+["Main tributary of Ganga?", ["Chambal","Yamuna","Son","Gandak"], 1],
+["River from Amarkantak?", ["Godavari","Narmada","Tapi","Krishna"], 1],
+["Which flows westward?", ["Godavari","Mahanadi","Narmada","Cauvery"], 2],
+["Tsangpo is name of Brahmaputra in?", ["India","China","Bhutan","Bangladesh"], 1],
+["River forming Chilika Lake?", ["Mahanadi","Godavari","Krishna","Cauvery"], 0],
+["Largest drainage basin?", ["Indus","Ganga","Godavari","Krishna"], 1],
+["Tungabhadra is tributary of?", ["Krishna","Godavari","Cauvery","Mahanadi"], 0],
+["River forming estuaries?", ["Godavari","Krishna","Narmada","Ganga"], 2],
+["Indus originates from?", ["Himalayas","Karakoram","Tibetan Plateau","Aravalli"], 2],
+["River flowing in rift valley?", ["Krishna","Tapi","Mahanadi","Ganga"], 1],
+["Sundarbans delta formed by?", ["Brahmaputra","Ganga","Hooghly","Teesta"], 1],
+["Sabarmati originates from?", ["Vindhya","Aravalli","Satpura","Western Ghats"], 1],
+["River between Vindhya & Satpura?", ["Tapi","Narmada","Luni","Sabarmati"], 1],
+["Snow-fed river?", ["Luni","Godavari","Ganga","Cauvery"], 2],
+["Oldest river system?", ["Indus","Ganga","Narmada","Godavari"], 2]
+];
+
+questions.forEach((q, i) => {
+document.write(`<div class='question'><p><b>Q${i+1}. ${q[0]}</b></p>`);
+q[1].forEach((opt, j) => {
+document.write(`<input type='radio' name='q${i}' value='${j}'> ${opt}<br>`);
+});
+document.write("</div>");
+});
+</script>
+
+<button type="button" onclick="calculateScore()">Submit Test</button>
+</form>
+
+<div id="result" class="result"></div>
+</div>
+
+<script>
+function calculateScore(){
+let score = 0;
+questions.forEach((q, i) => {
+let selected = document.querySelector(`input[name='q${i}']:checked`);
+if(selected){
+if(parseInt(selected.value) === q[2]) score += 1;
+else score -= 0.25;
+}
+});
+document.getElementById("result").innerHTML =
+`Your Final Score: <b>${score.toFixed(2)} / 25</b>`;
+}
+</script>
+
+</body>
+</html>
